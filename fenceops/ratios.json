@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "from": "2026-01-01",
+      "percent": {
+        "5": { "easy": 70, "normal": 60, "hard": 50 },
+        "10": { "easy": 60, "normal": 55, "hard": 45 }
+      }
+    }
+  ]
+}
